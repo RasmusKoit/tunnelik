@@ -16,7 +16,7 @@ path = "src/main.rs"
 windows-service = "0.8"
 windows-core = "0.62"
 windows-link = "0.2"
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_Security",
     "Win32_Security_Authorization",
