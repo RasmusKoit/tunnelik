@@ -16,7 +16,7 @@ tunnelik-plugin = { path = "../plugin" }
 windows-core = "0.62"
 windows-collections = "0.3"
 windows-future = "0.3"
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
     "ApplicationModel",
     "ApplicationModel_Background",
     "Foundation",
